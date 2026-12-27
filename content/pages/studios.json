@@ -194,6 +194,7 @@
       "photos": [
         {
           "fileName": "Bill Adair at WikiConference North America 2026 (cropped).jpg",
+          "href": "https://photos.wikiportraits.org/photos/202646718",
           "subjects": ["Bill Adair"],
           "wikipedia": "https://en.wikipedia.org/wiki/Bill_Adair_(journalist)",
           "event": "WikiConference North America 2026",
@@ -204,6 +205,7 @@
         },
         {
           "fileName": "Kelley Kali portrait at WikiPortraits Studio at Sundance 2025 4 (cropped).jpg",
+          "href": "https://photos.wikiportraits.org/photos/165030647",
           "subjects": ["Kelley Kali"],
           "wikipedia": "https://en.wikipedia.org/wiki/Kelley_Kali",
           "event": "Sundance Film Festival 2025",
@@ -214,6 +216,7 @@
         },
         {
           "fileName": "Ray Suarez at the National Association of Hispanic Journalists conference in 2025 01 (cropped).jpg",
+          "href": "https://photos.wikiportraits.org/photos/170472008",
           "subjects": ["Ray Suarez"],
           "wikipedia": "https://en.wikipedia.org/wiki/Ray_Suarez",
           "event": "National Association of Hispanic Journalists Convention 2025",
@@ -223,6 +226,7 @@
         },
         {
           "fileName": "Sundance Film Festival 2024 - Goh Nakamura-104A3212.jpg",
+          "href": "https://photos.wikiportraits.org/photos/144628533",
           "subjects": ["Goh Nakamura"],
           "wikipedia": "https://en.wikipedia.org/wiki/Goh_Nakamura",
           "event": "Sundance Film Festival 2024",
@@ -233,6 +237,7 @@
         },
         {
           "fileName": "Freddie Wong WikiPortrait at SXSW 2024 Taken March 13, 2024.jpg",
+          "href": "https://photos.wikiportraits.org/photos/146402123",
           "subjects": ["Freddie Wong"],
           "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Wong",
           "event": "SXSW 2024",
@@ -243,6 +248,7 @@
         },
         {
           "fileName": "John Cameron Mitchell at the Alza Film Festival.jpg",
+          "href": "https://photos.wikiportraits.org/photos/201935695",
           "subjects": ["John Cameron Mitchell"],
           "wikipedia": "https://en.wikipedia.org/wiki/John_Cameron_Mitchell",
           "event": "Alza Film Festival 2026",
@@ -253,6 +259,7 @@
         },
         {
           "fileName": "Sunny Dooley at SXSW 2025 01 (crop).jpg",
+          "href": "https://photos.wikiportraits.org/photos/162869623",
           "subjects": ["Sunny Dooley"],
           "wikipedia": "https://en.wikipedia.org/wiki/Sunny_Dooley",
           "event": "SXSW 2025",
@@ -263,6 +270,7 @@
         },
         {
           "fileName": "Kearran Giovanni portrait at WikiPortraits Studio at Sundance 2025 2.jpg",
+          "href": "https://photos.wikiportraits.org/photos/165030522",
           "subjects": ["Kearran Giovanni"],
           "wikipedia": "https://en.wikipedia.org/wiki/Kearran_Giovanni",
           "event": "Sundance Film Festival 2025",
