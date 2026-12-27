@@ -11,7 +11,7 @@
       },
       {
         "label": "Volunteer as a photographer",
-        "href": "/join/",
+        "href": "/volunteer/",
         "color": "blue"
       },
       {
@@ -255,7 +255,7 @@
       "items": [
         {
           "label": "Volunteer as a photographer",
-          "href": "/join/",
+          "href": "/volunteer/",
           "description": "Help us cover events near you."
         },
         {

@@ -30,7 +30,7 @@
     },
     {
       "label": "Join",
-      "href": "/join/",
+      "href": "/volunteer/",
       "primary": true
     }
   ],
@@ -62,8 +62,8 @@
       "to": "/team/"
     },
     {
-      "from": "/volunteer/",
-      "to": "/join/"
+      "from": "/join/",
+      "to": "/volunteer/"
     },
     {
       "from": "/press/",

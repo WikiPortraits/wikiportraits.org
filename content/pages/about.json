@@ -36,7 +36,7 @@
         "buttons": [
           {
             "label": "Volunteer as a photographer",
-            "href": "/join/",
+            "href": "/volunteer/",
             "primary": true
           },
           {
