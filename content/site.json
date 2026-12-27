@@ -1,0 +1,73 @@
+{
+  "name": "WikiPortraits",
+  "url": "https://wikiportraits.org",
+  "contactEmail": "hello@wikiportraits.org",
+  "description": "WikiPortraits sends photographers to festivals, conferences, and other events to take freely licensed portraits of notable people for Wikipedia.",
+  "nav": [
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Studios",
+      "href": "/studios/"
+    },
+    {
+      "label": "Team",
+      "href": "/team/"
+    },
+    {
+      "label": "Collection",
+      "href": "https://photos.wikiportraits.org/"
+    },
+    {
+      "label": "Blog",
+      "href": "https://blog.wikiportraits.org/"
+    },
+    {
+      "label": "Donate",
+      "href": "/donate/"
+    },
+    {
+      "label": "Join",
+      "href": "/join/",
+      "primary": true
+    }
+  ],
+  "footer": {
+    "lead": "Get in touch at hello@wikiportraits.org.",
+    "groups": [
+      {
+        "heading": "Resources",
+        "links": [
+          {
+            "label": "Photo collection",
+            "href": "https://photos.wikiportraits.org/"
+          },
+          {
+            "label": "Event Coverage Hub",
+            "href": "https://hub.wikiportraits.org/"
+          },
+          {
+            "label": "Blog",
+            "href": "https://blog.wikiportraits.org/"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "from": "/our-team/",
+      "to": "/team/"
+    },
+    {
+      "from": "/volunteer/",
+      "to": "/join/"
+    },
+    {
+      "from": "/press/",
+      "to": "/about/"
+    }
+  ]
+}

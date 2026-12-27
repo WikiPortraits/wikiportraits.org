@@ -1,0 +1,277 @@
+{
+  "path": "/studios/",
+  "title": "Studios",
+  "description": "WikiPortraits Studio brings a portrait studio to your event.",
+  "hero": {
+    "heading": "WikiPortraits Studio",
+    "note": "by writing to studio@wikiportraits.org",
+    "buttons": [
+      {
+        "label": "Book a studio",
+        "emailSubject": "WikiPortraits Studio",
+        "email": "studio@wikiportraits.org",
+        "primary": true
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "text",
+      "even": true,
+      "prose": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "WikiPortraits sends a professional photographer to set up a photo studio at your event, where attendees can drop by to have their portrait taken. Photos are sent to attendees after the event, with an opportunity to review and opt in or out of having the photo uploaded to Wikimedia Commons under a free license. For those with Wikipedia articles or Wikidata items, the photos can be used to illustrate their pages.",
+            "Because every photo is freely licensed, the press, your team, and the people photographed can all use them, with credit to the photographer.",
+            "Studios are usually booked and paid for by the event. Since 2024 we've taken more than 5,000 studio photos, and we're bringing it to more events."
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "fileName": "WikiPortraits Studio BTS at Sundance 2024.jpg",
+          "description": "A photographer takes a portrait of three guests standing in front of a black backdrop, under two studio lights.",
+          "author": "Kevin Payravi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "fileName": "WikiPortraits Studio at Sundance 2025 with Ksenia Novikova.jpg",
+          "description": "A photographer takes a portrait of a guest standing in front of a gray backdrop, between two softbox lights.",
+          "author": "Jennifer 8. Lee",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "fileName": "Sesión de retratos realizada por Iván Martínez en WECUDI 2025 - 04.jpg",
+          "description": "A photographer takes a portrait of a guest in front of a Wikimedia backdrop, between two studio lights.",
+          "author": "Luisalvaz",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "fileName": "SXSW-2024-alih-1538-WikiPortraits Studio space at 811 Congress.jpg",
+          "description": "A photographer takes a portrait of a guest under a large studio light while another guest waits.",
+          "author": "Fuzheado",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "type": "galleries",
+      "heading": "Sample studios",
+      "items": [
+        {
+          "heading": "National Association of Hispanic Journalists Convention 2025",
+          "more": {
+            "label": "All photos from this studio",
+            "href": "https://photos.wikiportraits.org/event/71396/wikiportraits-studio-at-2025-national-association-of-hispanic-journalists-convention"
+          },
+          "photos": [
+            {
+              "fileName": "Ana Cabrera at the National Association of Hispanic Journalists conference in 2025 05.jpg",
+              "href": "https://photos.wikiportraits.org/photos/170474140",
+              "subjects": ["Ana Cabrera"],
+              "description": "Ana Cabrera at the WikiPortraits Studio during the 2025 National Association of Hispanic Journalists Convention.",
+              "author": "Sarah K Joyce",
+              "license": "CC BY-SA 4.0"
+            },
+            {
+              "fileName": "Daisy Hernandez at the National Association of Hispanic Journalists conference in 2025 01.jpg",
+              "href": "https://photos.wikiportraits.org/photos/170470509",
+              "subjects": ["Daisy Hernandez"],
+              "description": "Daisy Hernandez at the WikiPortraits Studio during the 2025 National Association of Hispanic Journalists Convention.",
+              "author": "Sarah K Joyce",
+              "license": "CC BY-SA 4.0"
+            },
+            {
+              "fileName": "Katherine Reynolds Lewis at the National Association of Hispanic Journalists conference in 2025.jpg",
+              "href": "https://photos.wikiportraits.org/photos/170474184",
+              "subjects": ["Katherine Reynolds Lewis"],
+              "description": "Katherine Reynolds Lewis at the WikiPortraits Studio during the 2025 National Association of Hispanic Journalists Convention.",
+              "author": "Sarah K Joyce",
+              "license": "CC BY-SA 4.0"
+            },
+            {
+              "fileName": "Diana Fuentes at the National Association of Hispanic Journalists conference in 2025 01.jpg",
+              "href": "https://photos.wikiportraits.org/photos/170468913",
+              "subjects": ["Diana Fuentes"],
+              "description": "Diana Fuentes at the WikiPortraits Studio during the 2025 National Association of Hispanic Journalists Convention.",
+              "author": "Sarah K Joyce",
+              "license": "CC BY-SA 4.0"
+            }
+          ]
+        },
+        {
+          "heading": "Queering Wiki 2026",
+          "more": {
+            "label": "All photos from this studio",
+            "href": "https://photos.wikiportraits.org/event/75326/2026-queering-wiki"
+          },
+          "photos": [
+            {
+              "fileName": "Alimi Bisi 001.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204706089",
+              "subjects": ["Bisi Alimi"],
+              "description": "Bisi Alimi at the WikiPortraits Studio during Queering Wiki 2026.",
+              "author": "Sarran Hamilton",
+              "license": "CC BY 4.0",
+              "position": "50% 20%"
+            },
+            {
+              "fileName": "Devouard Florence 002.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204706126",
+              "subjects": ["Florence Devouard"],
+              "description": "Florence Devouard at the WikiPortraits Studio during Queering Wiki 2026.",
+              "author": "Sarran Hamilton",
+              "license": "CC BY 4.0",
+              "position": "50% 15%"
+            },
+            {
+              "fileName": "Pax Ahimsa Gethen October 2026 headshot.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204706150",
+              "subjects": ["Pax Ahimsa Gethen"],
+              "description": "Pax Ahimsa Gethen at the WikiPortraits Studio during Queering Wiki 2026.",
+              "author": "Sarran Hamilton",
+              "license": "CC BY 4.0"
+            },
+            {
+              "fileName": "Rasberry Lane 001.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204705892",
+              "subjects": ["Lane Rasberry"],
+              "description": "Lane Rasberry at the WikiPortraits Studio during Queering Wiki 2026.",
+              "author": "Sarran Hamilton",
+              "license": "CC BY 4.0",
+              "position": "50% 20%"
+            }
+          ]
+        },
+        {
+          "heading": "Y Combinator Fall batch 2026",
+          "more": {
+            "label": "All photos from this studio",
+            "href": "https://photos.wikiportraits.org/event/74794/2026-y-combinator-fall-batch"
+          },
+          "photos": [
+            {
+              "fileName": "Shirley Peng at Y Combinator Fall 2026.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204471222",
+              "subjects": ["Shirley Peng"],
+              "description": "Shirley Peng at the WikiPortraits Studio during Y Combinator's Fall 2026 batch.",
+              "author": "Everwest",
+              "license": "CC BY 4.0"
+            },
+            {
+              "fileName": "Quddus Pativada at Y Combinator Fall 2026.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204471183",
+              "subjects": ["Quddus Pativada"],
+              "description": "Quddus Pativada at the WikiPortraits Studio during Y Combinator's Fall 2026 batch.",
+              "author": "Everwest",
+              "license": "CC BY 4.0"
+            },
+            {
+              "fileName": "Nooshin Behroyan at Y Combinator Fall 2026.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204471160",
+              "subjects": ["Nooshin Behroyan"],
+              "description": "Nooshin Behroyan at the WikiPortraits Studio during Y Combinator's Fall 2026 batch.",
+              "author": "Everwest",
+              "license": "CC BY 4.0",
+              "position": "50% 15%"
+            },
+            {
+              "fileName": "Khaliq Gant at Y Combinator Fall 2026.jpg",
+              "href": "https://photos.wikiportraits.org/photos/204471012",
+              "subjects": ["Khaliq Gant"],
+              "description": "Khaliq Gant at the WikiPortraits Studio during Y Combinator's Fall 2026 batch.",
+              "author": "Everwest",
+              "license": "CC BY 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "heading": "Sample of notable people",
+      "photos": [
+        {
+          "fileName": "Bill Adair at WikiConference North America 2026 (cropped).jpg",
+          "subjects": ["Bill Adair"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Bill_Adair_(journalist)",
+          "event": "WikiConference North America 2026",
+          "description": "Bill Adair at the WikiPortraits Studio during WikiConference North America 2026.",
+          "author": "Kevin Payravi",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 10%"
+        },
+        {
+          "fileName": "Kelley Kali portrait at WikiPortraits Studio at Sundance 2025 4 (cropped).jpg",
+          "subjects": ["Kelley Kali"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Kelley_Kali",
+          "event": "Sundance Film Festival 2025",
+          "description": "Kelley Kali at the WikiPortraits Studio during the 2025 Sundance Film Festival.",
+          "author": "Kevin Payravi",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 20%"
+        },
+        {
+          "fileName": "Ray Suarez at the National Association of Hispanic Journalists conference in 2025 01 (cropped).jpg",
+          "subjects": ["Ray Suarez"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Ray_Suarez",
+          "event": "National Association of Hispanic Journalists Convention 2025",
+          "description": "Ray Suarez at the WikiPortraits Studio during the 2025 National Association of Hispanic Journalists Convention.",
+          "author": "Sarah K Joyce",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "fileName": "Sundance Film Festival 2024 - Goh Nakamura-104A3212.jpg",
+          "subjects": ["Goh Nakamura"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Goh_Nakamura",
+          "event": "Sundance Film Festival 2024",
+          "description": "Goh Nakamura at the WikiPortraits Studio during the 2024 Sundance Film Festival.",
+          "author": "Frank Schulenburg",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 5%"
+        },
+        {
+          "fileName": "Freddie Wong WikiPortrait at SXSW 2024 Taken March 13, 2024.jpg",
+          "subjects": ["Freddie Wong"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Wong",
+          "event": "SXSW 2024",
+          "description": "Freddie Wong at the WikiPortraits Studio during SXSW 2024.",
+          "author": "Frank Sun",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 10%"
+        },
+        {
+          "fileName": "John Cameron Mitchell at the Alza Film Festival.jpg",
+          "subjects": ["John Cameron Mitchell"],
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Cameron_Mitchell",
+          "event": "Alza Film Festival 2026",
+          "description": "John Cameron Mitchell at the WikiPortraits Studio during the 2026 Alza Film Festival.",
+          "author": "Colleen Sturtevant",
+          "license": "CC BY-SA 4.0",
+          "position": "45% 20%"
+        },
+        {
+          "fileName": "Sunny Dooley at SXSW 2025 01 (crop).jpg",
+          "subjects": ["Sunny Dooley"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Sunny_Dooley",
+          "event": "SXSW 2025",
+          "description": "Sunny Dooley at the WikiPortraits Studio during SXSW 2025.",
+          "author": "Rosiestep",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 10%"
+        },
+        {
+          "fileName": "Kearran Giovanni portrait at WikiPortraits Studio at Sundance 2025 2.jpg",
+          "subjects": ["Kearran Giovanni"],
+          "wikipedia": "https://en.wikipedia.org/wiki/Kearran_Giovanni",
+          "event": "Sundance Film Festival 2025",
+          "description": "Kearran Giovanni at the WikiPortraits Studio during the 2025 Sundance Film Festival.",
+          "author": "Kevin Payravi",
+          "license": "CC BY-SA 4.0",
+          "position": "50% 20%"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "path": "/donate/",
+  "title": "Donate",
+  "description": "Support WikiPortraits with a tax-deductible donation.",
+  "hero": {
+    "heading": "Donate to WikiPortraits"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "even": true,
+      "prose": [
+        {
+          "paragraphs": [
+            "WikiPortraits is a non-profit initiative supported by grants and donations. You can make a tax-deductible (U.S.) donation to our efforts to take freely licensed photos for Wikipedia, Wikimedia Commons, and the world. Donations are highly appreciated and go towards supporting our event coverage.",
+            "You can donate via the widget on this page, or through our [Infinite Giving profile](https://donate.infinitegiving.com/wikiportraits).",
+            "When donating, you can let us know if you'd like us to cover specific types of events or groups of people, and we'll try our best.",
+            "Prefer to sponsor an event or give another way? Write to hello@wikiportraits.org."
+          ]
+        }
+      ],
+      "actions": {
+        "heading": "Donate online",
+        "infiniteGivingWidget": {
+          "appId": "2U0ODHMZO"
+        },
+        "note": "Donations are processed by Infinite Giving and go to Writing Downtown, WikiPortraits's fiscal sponsor.",
+        "buttons": [
+          {
+            "label": "Donate",
+            "href": "https://donate.infinitegiving.com/wikiportraits",
+            "primary": true
+          }
+        ]
+      }
+    }
+  ]
+}

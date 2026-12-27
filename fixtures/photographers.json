@@ -1,0 +1,39 @@
+{
+  "photographers": [
+    {
+      "name": "Alex Example",
+      "bio": "Event and portrait photographer based in Zurich. Covers film festivals and tech conferences for WikiPortraits.",
+      "links": [{ "url": "https://example.com/alex", "label": "Portfolio" }],
+      "avatar_url": null,
+      "organizations": ["WikiPortraits", "Wikimedia CH"]
+    },
+    {
+      "name": "Jordan Demo",
+      "bio": "Music photographer. Shoots festivals across the UK.",
+      "links": [{ "url": "https://example.com/jordan" }],
+      "avatar_url": null,
+      "is_admin": true,
+      "organizations": ["WikiPortraits", "Wikimedia UK"]
+    },
+    {
+      "name": "Sam Sample",
+      "bio": null,
+      "links": [],
+      "avatar_url": null,
+      "organizations": ["WikiPortraits"]
+    },
+    {
+      "name": "Taylor Test",
+      "bio": "Documentary photographer and long-time Commons contributor. Runs the photo booth at conferences and helps new photographers with their first uploads.",
+      "links": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/User:TaylorTest",
+          "label": "Commons"
+        },
+        { "url": "https://example.com/taylor" }
+      ],
+      "avatar_url": null,
+      "organizations": []
+    }
+  ]
+}

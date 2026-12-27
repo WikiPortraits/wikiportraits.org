@@ -1,0 +1,21 @@
+{
+  "name": "wikiportraits.org",
+  "version": "1.0.0",
+  "description": "Static site for wikiportraits.org",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:offline": "node scripts/build.js --offline",
+    "featured": "node --env-file-if-exists=.env scripts/featured.js",
+    "serve": "python3 -m http.server 8000 -d dist"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@wikiportraits/halide": "1.15.0",
+    "marked": "18.4.2"
+  }
+}

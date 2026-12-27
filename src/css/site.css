@@ -1,0 +1,157 @@
+main > .wp-section-alt:first-child {
+  border-top: 0;
+}
+
+/* Hero (text left, photos right) */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--wp-space-3xl);
+  align-items: center;
+}
+
+/* Hero buttons stacked, each as wide as the longest */
+@media (min-width: 761px) {
+  .hero .wp-actions {
+    display: grid;
+    width: fit-content;
+  }
+}
+
+/* Buttons in brand blue and green */
+.button-blue {
+  color: var(--wp-on-brand-blue);
+  background: var(--wp-brand-blue);
+  border-color: var(--wp-brand-blue);
+}
+.button-blue:hover {
+  background: var(--wp-brand-blue-hover);
+  border-color: var(--wp-brand-blue-hover);
+}
+.button-green {
+  color: var(--wp-on-brand-green);
+  background: var(--wp-brand-green);
+  border-color: var(--wp-brand-green);
+}
+.button-green:hover {
+  background: var(--wp-brand-green-hover);
+  border-color: var(--wp-brand-green-hover);
+}
+
+/* Photos beside prose */
+.mosaic-centered {
+  --wp-photo-position: center;
+}
+
+/* Two columns, the second narrower unless --even */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+  gap: var(--wp-space-3xl);
+  align-items: start;
+}
+.split--even {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+/* Side column, with gap in place of margins */
+.side {
+  display: grid;
+  gap: var(--wp-space-lg);
+}
+.side > * {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .hero,
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--wp-space-2xl);
+  }
+}
+
+/* Stats */
+.stats {
+  margin-top: var(--wp-space-xl);
+}
+.stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  flex-basis: 30%;
+  padding: var(--wp-space-md);
+  overflow-wrap: normal;
+}
+.stats dt {
+  font-size: var(--wp-font-size-base);
+}
+.stats dd {
+  font-size: clamp(var(--wp-font-size-xl), 1rem + 1vw, var(--wp-font-size-2xl));
+  line-height: 1.2;
+}
+@media (max-width: 480px) {
+  .stats > div {
+    flex-basis: 40%;
+  }
+}
+
+/* Side column stats, one per row with the number before its label */
+.side .stats {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0 var(--wp-space-md);
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+.side .stats > div {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+  align-items: center;
+  padding: var(--wp-space-sm) 0;
+  border-top: 1px solid var(--wp-border);
+}
+.side .stats > div:last-child {
+  padding-bottom: 0;
+}
+.side .stats dt {
+  font-size: var(--wp-font-size-sm);
+  text-wrap: balance;
+}
+.side .stats dd {
+  order: -1;
+  font-size: var(--wp-font-size-xl);
+}
+
+/* Logo strips */
+.wp-logos ul {
+  align-items: center;
+}
+.logos-captioned ul {
+  align-items: flex-end;
+}
+
+/* Team cards */
+.member-bio {
+  --wp-clamp-lines: 4;
+}
+@media (max-width: 760px) {
+  .member-bio {
+    --wp-clamp-lines: 2;
+  }
+}
+
+.member-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--wp-space-2xs) var(--wp-space-md);
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+/* Footer */
+.wp-footer .wp-brand {
+  margin-bottom: var(--wp-space-sm);
+}

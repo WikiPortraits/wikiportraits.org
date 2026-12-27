@@ -1,0 +1,148 @@
+{
+  "path": "/about/",
+  "title": "About",
+  "description": "Why many Wikipedia biographies have poor photos or none, and what WikiPortraits does about it.",
+  "hero": {
+    "heading": "About WikiPortraits"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "prose": [
+        {
+          "heading": "Wikipedia's photo challenge",
+          "paragraphs": [
+            "Wikipedia and other Wikimedia projects generally require freely licensed images. Most published photos of notable people are non-free press images, so many Wikipedia biographies have lower-quality photos, or none at all.",
+            "In 2009, The New York Times covered it in [\"Wikipedia May Be a Font of Facts, but It's a Desert for Photos\"](https://www.nytimes.com/2009/07/20/arts/design/20images.html). More than a decade later, the problem persists."
+          ]
+        },
+        {
+          "heading": "Sending photographers to events",
+          "paragraphs": [
+            "An effective way to gather freely-licensed photos of notable figures at-scale is to go to where they are! Over the years, Wikimedia's [regional affiliates](https://meta.wikimedia.org/wiki/Wikimedia_movement_affiliates) have worked to get photographers to cover events in their regions.",
+            "In 2024, WikiPortraits was founded to also help address this challenge on a new scale, starting with the United States and rapidly expanding globally. We have an increasingly diverse and expansive network of wiki photographers across over 40 countries. In addition to improving Wikipedia's media coverage of local and international events (through credentialing, logistics, and funding support), we are building a pipeline to recruit new photographers to Wikimedia Commons, and bring new editors to Wikipedia."
+          ]
+        },
+        {
+          "heading": "Events we've covered",
+          "paragraphs": [
+            "Since 2024, WikiPortraits photographers have covered hundreds of events across dozens of countries, including but not limited to Sundance Film Festival, SXSW, Cannes Film Festival, Edinburgh Festival Fringe, FIFA World Cup, Winter Olympics, Jaipur Literature Festival, Venice Film Festival, Toronto International Film Festival, the Nobel Prizes, and CES.",
+            "At some events we also set up a [portrait studio](/studios/) where anyone with a Wikipedia page, speaker or not, can drop by and have their photo taken."
+          ]
+        }
+      ],
+      "actions": {
+        "heading": "Get involved",
+        "buttons": [
+          {
+            "label": "Volunteer as a photographer",
+            "href": "/join/",
+            "primary": true
+          },
+          {
+            "label": "Host a studio",
+            "href": "/studios/",
+            "color": "blue"
+          },
+          {
+            "label": "Donate",
+            "href": "/donate/",
+            "color": "green"
+          }
+        ]
+      },
+      "stats": {
+        "heading": "Our impact",
+        "lead": "More than 1 out of every 50 pageviews on Wikipedia has a WikiPortraits photo.",
+        "items": [
+          {
+            "value": "500 million+",
+            "label": "Monthly views of WikiPortraits photos"
+          },
+          {
+            "value": "130,000+",
+            "label": "Photos uploaded since 2024"
+          },
+          {
+            "value": "10,000+",
+            "label": "Wikipedia articles illustrated"
+          },
+          {
+            "value": "180+",
+            "label": "Language editions of Wikipedia using our photos"
+          },
+          {
+            "value": "200+",
+            "label": "Photographers around the world"
+          },
+          {
+            "value": "40+",
+            "label": "Countries represented by our photographers"
+          }
+        ]
+      }
+    },
+    {
+      "type": "articles",
+      "heading": "In the news",
+      "lead": "For interviews or background, write to hello@wikiportraits.org. Our [press release](/press/wikiportraits-press-release-2025-07-28.pdf) from July 28, 2025 is also available.",
+      "items": [
+        {
+          "title": "Amateur photographers hope to fix Wikipedia's 'terrible' pictures",
+          "source": "BBC News",
+          "href": "https://www.bbc.com/news/articles/cqly43k3d45o",
+          "date": "2025-03-29"
+        },
+        {
+          "title": "Photographers Are on a Mission to Fix Wikipedia's Famously Bad Celebrity Portraits",
+          "source": "404 Media",
+          "href": "https://www.404media.co/photographers-are-on-a-mission-to-fix-wikipedias-famously-bad-celebrity-portraits/",
+          "date": "2025-03-10"
+        },
+        {
+          "title": "This volunteer crew is on a mission to fix Wikipedia's worst celebrity photos",
+          "source": "Fast Company",
+          "href": "https://www.fastcompany.com/91296845/this-volunteer-crew-is-on-a-mission-to-fix-wikipedias-worst-celebrity-photos",
+          "date": "2025-03-13"
+        },
+        {
+          "title": "Volunteer photographers are fixing Wikipedia's terrible celebrity headshots",
+          "source": "Engadget",
+          "href": "https://www.engadget.com/entertainment/volunteer-photographers-are-fixing-wikipedias-terrible-celebrity-headshots-194454358.html",
+          "date": "2025-03-10"
+        },
+        {
+          "title": "WikiPortraits is On a Mission to Fix Bad Wikipedia Celebrity Portraits",
+          "source": "PetaPixel",
+          "href": "https://petapixel.com/2025/03/11/wikiportraits-is-on-a-mission-to-fix-bad-wikipedia-celebrity-portraits/",
+          "date": "2025-03-11"
+        },
+        {
+          "title": "Der Text ist top, das Bild ein Blob",
+          "source": "Zeit Online",
+          "href": "https://www.zeit.de/digital/internet/2025-06/wikipedia-fotos-wikiportraits-lizenzen-bilder",
+          "date": "2025-06-24",
+          "lang": "de"
+        },
+        {
+          "title": "Culture Internet du vendredi 14 mars 2025",
+          "source": "Radio France",
+          "href": "https://www.radiofrance.fr/mouv/podcasts/culture-internet/culture-internet-du-vendredi-14-mars-2025-8698007",
+          "date": "2025-03-14",
+          "lang": "fr",
+          "kind": "Podcast"
+        }
+      ]
+    },
+    {
+      "type": "featured",
+      "heading": "Featured photos",
+      "lead": "A selection of our photographers' work.",
+      "count": 10,
+      "more": {
+        "label": "See the whole collection",
+        "href": "https://photos.wikiportraits.org/"
+      }
+    }
+  ]
+}

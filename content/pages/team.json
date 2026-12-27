@@ -1,0 +1,14 @@
+{
+  "path": "/team/",
+  "title": "Team",
+  "description": "The photographers behind WikiPortraits.",
+  "hero": {
+    "heading": "Our team",
+    "lead": "The WikiPortraits team spans photographers from over 40 countries. Below is a subset who have shared their profiles. If you're interested in joining, see [how to join](/join/)."
+  },
+  "sections": [
+    {
+      "type": "team"
+    }
+  ]
+}

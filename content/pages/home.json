@@ -1,0 +1,274 @@
+{
+  "path": "/",
+  "hero": {
+    "heading": "Improving Wikipedia's photos of people and events",
+    "lead": "The WikiPortraits initiative covers festivals, conferences, sports, and other events to capture openly licensed photos for Wikipedia and beyond.",
+    "buttons": [
+      {
+        "label": "Browse the collection",
+        "href": "https://photos.wikiportraits.org/",
+        "primary": true
+      },
+      {
+        "label": "Volunteer as a photographer",
+        "href": "/join/",
+        "color": "blue"
+      },
+      {
+        "label": "Donate",
+        "href": "/donate/",
+        "color": "green"
+      }
+    ],
+    "photos": [
+      {
+        "fileName": "Taye Diggs at the Alza Film Festival.jpg",
+        "href": "https://photos.wikiportraits.org/photos/201935696",
+        "subjects": ["Taye Diggs"],
+        "description": "Taye Diggs at the ALZA Festival premiere of Reunion Island in New York City.",
+        "author": "Colleen Sturtevant",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "fileName": "Naomi Ackie at 2026 London Film Festival 03.jpg",
+        "href": "https://photos.wikiportraits.org/photos/201518769",
+        "subjects": ["Naomi Ackie"],
+        "description": "Naomi Ackie on the red carpet at the 2026 BFI London Film Festival.",
+        "author": "Mateusz Malta",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "fileName": "Jackie Chan - 2025 Locarno Film Festival.jpg",
+        "href": "https://photos.wikiportraits.org/photos/172329030",
+        "subjects": ["Jackie Chan"],
+        "description": "Jackie Chan on the red carpet at the 2025 Locarno Film Festival.",
+        "author": "Segolene Liger",
+        "license": "CC BY-SA 4.0",
+        "position": "top"
+      },
+      {
+        "fileName": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg",
+        "href": "https://photos.wikiportraits.org/photos/195518244",
+        "subjects": ["Lionel Messi"],
+        "description": "Lionel Messi during Argentina's match against Egypt at the 2026 FIFA World Cup.",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "position": "top"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "featured",
+      "heading": "Featured photos",
+      "lead": "A selection of our photographers' work.",
+      "count": 15,
+      "more": {
+        "label": "See the whole collection",
+        "href": "https://photos.wikiportraits.org/"
+      }
+    },
+    {
+      "type": "stats",
+      "heading": "Our impact",
+      "lead": "More than 1 out of every 50 pageviews on Wikipedia has a WikiPortraits photo.",
+      "items": [
+        {
+          "value": "500 million+",
+          "label": "Monthly views of WikiPortraits photos"
+        },
+        {
+          "value": "130,000+",
+          "label": "Photos uploaded since 2024"
+        },
+        {
+          "value": "10,000+",
+          "label": "Wikipedia articles illustrated"
+        },
+        {
+          "value": "180+",
+          "label": "Language editions of Wikipedia using our photos"
+        },
+        {
+          "value": "200+",
+          "label": "Volunteer photographers around the world"
+        },
+        {
+          "value": "40+",
+          "label": "Countries represented by our photographers"
+        }
+      ]
+    },
+    {
+      "type": "logos",
+      "heading": "Our photos in the press",
+      "lead": "Some of the outlets that have used WikiPortraits photos.",
+      "note": "Logos are trademarks of their respective owners. Their appearance does not imply endorsement of or affiliation with WikiPortraits.",
+      "strips": [
+        {
+          "items": [
+            {
+              "name": "Far Out Magazine",
+              "href": "https://faroutmagazine.co.uk/",
+              "logo": "/logos/far-out-magazine.png"
+            },
+            {
+              "name": "Dexerto",
+              "href": "https://www.dexerto.com/",
+              "logo": "/logos/dexerto.svg"
+            },
+            {
+              "name": "International Business Times",
+              "href": "https://www.ibtimes.com/",
+              "logo": "/logos/international-business-times.svg"
+            },
+            {
+              "name": "FandomWire",
+              "href": "https://fandomwire.com/",
+              "logo": "/logos/fandomwire.png"
+            },
+            {
+              "name": "TheFalse9",
+              "href": "https://thefalse9.com/",
+              "logo": "/logos/thefalse9.png"
+            },
+            {
+              "name": "Colombia One",
+              "href": "https://colombiaone.com/",
+              "logo": "/logos/colombia-one.png"
+            },
+            {
+              "name": "Texas Standard",
+              "href": "https://www.texasstandard.org/",
+              "logo": "/logos/texas-standard.png"
+            },
+            {
+              "name": "Upworthy",
+              "href": "https://www.upworthy.com/",
+              "logo": "/logos/upworthy.svg"
+            },
+            {
+              "name": "Hindustan Times",
+              "href": "https://www.hindustantimes.com/",
+              "logo": "/logos/hindustan-times.svg"
+            },
+            {
+              "name": "AXS TV",
+              "href": "https://www.axs.tv/",
+              "logo": "/logos/axs-tv.svg"
+            },
+            {
+              "name": "The Prague Reporter",
+              "href": "https://www.praguereporter.com/",
+              "logo": "/logos/prague-reporter.png"
+            },
+            {
+              "name": "OC Media",
+              "href": "https://oc-media.org/",
+              "logo": "/logos/oc-media.png"
+            },
+            {
+              "name": "The Bay State Banner",
+              "href": "https://www.baystatebanner.com/",
+              "logo": "/logos/bay-state-banner.png"
+            }
+          ]
+        },
+        {
+          "heading": "And in student newspapers",
+          "lead": "Our photos help student reporters have access to quality media.",
+          "items": [
+            {
+              "name": "Daily Trojan",
+              "caption": "University of Southern California",
+              "href": "https://dailytrojan.com/",
+              "logo": "/logos/daily-trojan.png"
+            },
+            {
+              "name": "Varsity",
+              "caption": "University of Cambridge",
+              "href": "https://www.varsity.co.uk/",
+              "logo": "/logos/varsity.svg"
+            },
+            {
+              "name": "The Cavalier Daily",
+              "caption": "University of Virginia",
+              "href": "https://www.cavalierdaily.com/",
+              "logo": "/logos/cavalier-daily.png"
+            },
+            {
+              "name": "The Denver Clarion",
+              "caption": "University of Denver",
+              "href": "https://duclarion.com/",
+              "logo": "/logos/denver-clarion.png"
+            },
+            {
+              "name": "The Johns Hopkins News-Letter",
+              "caption": "Johns Hopkins University",
+              "href": "https://www.jhunewsletter.com/",
+              "logo": "/logos/johns-hopkins-news-letter.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Partners and funders",
+      "paragraphs": [
+        "We've worked with a number of Wikimedia organizations to help photographers cover events around the world, and greatly appreciate their support!"
+      ],
+      "items": [
+        {
+          "label": "Wikimedia Foundation",
+          "href": "https://wikimediafoundation.org/"
+        },
+        {
+          "label": "Wikimedia CH",
+          "href": "https://wikimedia.ch/"
+        },
+        {
+          "label": "AfroCROWD",
+          "href": "https://afrocrowd.org/"
+        },
+        {
+          "label": "Wikimedia Canada",
+          "href": "https://www.wikimedia.ca/"
+        },
+        {
+          "label": "Wikimedia Italia",
+          "href": "https://www.wikimedia.it/"
+        },
+        {
+          "label": "Wikimedia Norge",
+          "href": "https://wikimedia.no/"
+        },
+        {
+          "label": "Wikimedia UK",
+          "href": "https://wikimedia.org.uk/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Get involved",
+      "items": [
+        {
+          "label": "Volunteer as a photographer",
+          "href": "/join/",
+          "description": "Help us cover events near you."
+        },
+        {
+          "label": "Host a studio",
+          "href": "/studios/",
+          "description": "Bring a portrait studio to your event, for speakers and attendees."
+        },
+        {
+          "label": "Donate",
+          "href": "/donate/",
+          "description": "Support our volunteers with a tax-deductible (U.S.) donation."
+        }
+      ]
+    }
+  ]
+}

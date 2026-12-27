@@ -1,0 +1,118 @@
+{
+  "path": "/join/",
+  "title": "Join",
+  "description": "How photographers join WikiPortraits, and how we help them get credentialed to cover events.",
+  "hero": {
+    "heading": "Join WikiPortraits",
+    "buttons": [
+      {
+        "label": "Apply to join",
+        "href": "https://hub.wikiportraits.org/apply",
+        "primary": true
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "text",
+      "prose": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "WikiPortraits photographers are volunteers who cover festivals, sports, conferences, and other events as press. WikiPortraits photographers share their photos to Wikimedia Commons under a free license, allowing Wikipedia, the press, and anyone else to use them as long as they credit you and WikiPortraits. We welcome aspiring amateurs and seasoned professionals alike, and you don't need any experience with Wikipedia. We strive to have a community that is supportive, friendly, and collaborative, helping photographers improve their skills and get new experiences.",
+            "To volunteer, [apply on the Event Coverage Hub](https://hub.wikiportraits.org/apply).",
+            "Generally, WikiPortraits photographers cover events in their local area that they are interested in, and are also welcome to upload existing photos from their personal collection. With enough coverage and experience, we also send photographers to help cover larger or international events when needed (for which we often provide travel support). Our [Studios](/studios/) also provide professional paid work, which we are starting to ramp up."
+          ]
+        }
+      ],
+      "actions": {
+        "heading": "Get involved",
+        "note": "Questions? Write to hello@wikiportraits.org.",
+        "buttons": [
+          {
+            "label": "Apply to join",
+            "href": "https://hub.wikiportraits.org/apply",
+            "primary": true
+          },
+          {
+            "label": "Host a studio",
+            "href": "/studios/",
+            "color": "blue"
+          },
+          {
+            "label": "Donate",
+            "href": "/donate/",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "type": "snapshots",
+      "heading": "Behind the scenes",
+      "items": [
+        {
+          "image": "/team/cannes-2025.jpg",
+          "caption": "Cannes Film Festival 2025",
+          "description": "Three members of the team in tuxedos laugh together."
+        },
+        {
+          "image": "/team/fifa-world-cup-2026.jpg",
+          "caption": "FIFA World Cup 2026",
+          "description": "Two photographers in green photo bibs take a selfie beside the pitch, with a row of photographers and a full stadium behind them.",
+          "position": "50% 35%"
+        },
+        {
+          "image": "/team/jaipur-literature-2026.jpg",
+          "caption": "Jaipur Literature Festival 2026",
+          "description": "Four photographers holding cameras take a selfie in a courtyard garden."
+        },
+        {
+          "image": "/team/busan-2026.jpg",
+          "caption": "Busan International Film Festival 2026",
+          "description": "Two photographers with cameras take a selfie in front of the Busan International Film Festival venue."
+        },
+        {
+          "image": "/team/art-basel-2025.jpg",
+          "caption": "Art Basel 2025",
+          "description": "Four photographers with cameras take a selfie in front of a painted Art Basel exhibition hall."
+        },
+        {
+          "image": "/team/wikimania-2025.jpg",
+          "caption": "Wikimania 2025",
+          "description": "A photographer holds a camera and shows a WikiPortraits media badge."
+        },
+        {
+          "image": "/team/edinburgh-book-2025.jpg",
+          "caption": "Edinburgh International Book Festival 2025",
+          "description": "A photographer takes a portrait of a man seated on a stool in front of an Edinburgh International Book Festival backdrop."
+        },
+        {
+          "image": "/team/essence-2025.jpg",
+          "caption": "Essence Festival 2025",
+          "description": "A group of photographers pose for a selfie in a restaurant, some with their arms raised."
+        },
+        {
+          "image": "/team/sxsw-london-2026.jpg",
+          "caption": "SXSW London 2026",
+          "description": "A photographer looks through a camera with a long white lens at an outdoor event."
+        },
+        {
+          "image": "/team/wikimania-2026.jpg",
+          "caption": "Wikimania 2026",
+          "description": "Four photographers wearing conference lanyards hold up their cameras and lenses."
+        },
+        {
+          "image": "/team/sxsw-london.jpg",
+          "caption": "SXSW London",
+          "description": "Three photographers with cameras stand on a roof terrace, with London's skyline behind them."
+        },
+        {
+          "image": "/team/three-legged-dog-picnic-2026.jpg",
+          "caption": "San Francisco Three Legged Dog Picnic 2026",
+          "description": "A photographer lies on the grass to photograph a dog in a harness at a picnic in a park."
+        }
+      ]
+    }
+  ]
+}
